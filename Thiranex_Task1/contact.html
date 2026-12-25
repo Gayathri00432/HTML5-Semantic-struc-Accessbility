@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Contact Gayathri G for collaboration, internship opportunities and professional connections.">
+
+    <meta name="author" content="Gayathri G">
+
+    <meta name="robots" content="index, follow">
+
+    <title>Contact | Gayathri G Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="container">
+
+            <h1 class="logo">Gayathri G</h1>
+
+            <!-- Navigation -->
+
+            <nav aria-label="Main navigation">
+
+                <ul>
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="projects.html">Projects</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html"
+                           aria-current="page">Contact</a>
+                    </li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+
+    <main id="main-content">
+
+        <!-- Page Heading -->
+
+        <section class="page-heading">
+
+            <div class="container">
+
+                <h2>Contact Me</h2>
+
+                <p>
+                    Feel free to get in touch with me!
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Form -->
+
+        <section class="contact-section container">
+
+            <div class="card">
+
+                <h2>Send Me a Message</h2>
+
+                <form id="contactForm">
+
+                    <!-- Name -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+                    <!-- Email -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            placeholder="Enter your email"
+                            required>
+
+                    </div>
+
+                    <!-- Phone -->
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number (Optional)
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            autocomplete="tel"
+                            placeholder="Enter your phone number">
+
+                    </div>
+
+                    <!-- Subject -->
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            placeholder="Enter subject"
+                            required>
+
+                    </div>
+
+                    <!-- Message -->
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Write your message here"
+                            required></textarea>
+
+                    </div>
+
+                    <!-- Submit Button -->
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                    <!-- Accessible Status Message -->
+
+                    <p
+                        id="formStatus"
+                        role="status"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Gayathri G.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const status =
+                document.getElementById("formStatus");
+
+            status.textContent =
+                "Thank you! Your message has been submitted successfully.";
+
+            form.reset();
+
+        });
+
+    </script>
+
+</body>
+
+</html>
